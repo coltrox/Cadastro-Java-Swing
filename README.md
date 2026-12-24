@@ -12,8 +12,8 @@ Janela em Java para cadastrar usuários e guardar os dados em um arquivo de text
 Você precisa do Java JDK 8 ou mais novo.
 
 ```bash
-git clone https://github.com/coltrox/Api-Swing-Java.git
-cd Api-Swing-Java
+git clone https://github.com/coltrox/Cadastro-Java-Swing.git
+cd Cadastro-Java-Swing
 javac -encoding UTF-8 CadastroUsuario.java
 java CadastroUsuario
 ```
