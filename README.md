@@ -1,29 +1,21 @@
-# Cadastro de Usuário – Java Swing
+# Cadastro de Usuário em Java Swing
 
-Projeto simples desenvolvido em **Java** utilizando **Swing** para criar uma interface gráfica que permite cadastrar usuários.  
-O sistema pede **nome**, **e-mail**, **idade** e **sexo**, valida as informações e salva tudo em um arquivo `.txt`.
+Janela em Java para cadastrar usuários e guardar os dados em um arquivo de texto.
 
----
+## Tecnologias
 
-##  Funcionalidades
+- **Java**
+- **Swing**, para a janela, os campos e os botões
 
- **Interface Gráfica (Swing)**  
-- Campos para **Nome**, **E-mail** e **Idade**.  
-- Botões de seleção para escolher **Masculino** ou **Feminino**.  
-- Botões **Cadastrar** e **Limpar**.
+## Como usar
 
- **Validação de Dados**  
-- Verifica se todos os campos estão preenchidos.  
-- Checa se o e-mail está no formato correto usando.  
-- Exibe mensagem de aviso se o email estiver errado ou se faltar informações.
+Você precisa do Java JDK 8 ou mais novo.
 
- **Cadastro e Salvamento**  
-- Mostra na tela um resumo das informações cadastradas.  
-- Salva os dados no arquivo `cadastros.txt` sem apagar cadastros antigos.
+```bash
+git clone https://github.com/coltrox/Api-Swing-Java.git
+cd Api-Swing-Java
+javac -encoding UTF-8 CadastroUsuario.java
+java CadastroUsuario
+```
 
- **Função de Limpar**  
-- Apaga todo o conteúdo dos campos.  
-- Desmarca a seleção de sexo.
-
- **Tratamento de Erro**  
-- Informa caso haja falha ao salvar no arquivo.
+Preencha nome, e-mail, idade e sexo e clique em **Cadastrar**. Os dados ficam em `cadastros.txt`, na mesma pasta. O botão **Limpar** esvazia o formulário.
